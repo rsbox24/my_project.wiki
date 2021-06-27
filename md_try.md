@@ -1,6 +1,8 @@
 ---
 ### link
-[`mk_link`](https://daringfireball.net/projects/markdown/syntax#link)
+[`mk_link`](https://daringfireball.net/projects/markdown/syntax#link) <br>
+[`critic_mk`](/critic_mk/) <br>
+
 
 ---
 ### markdown tryial
