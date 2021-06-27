@@ -1,7 +1,7 @@
 ---
 ### link
 [`mk_link`](https://daringfireball.net/projects/markdown/syntax#link) <br>
-[`critic_mk`](/critic_mk/) <br>
+[`critic_mk`](/http://criticmarkup.com/users-guide.php/) <br>
 
 
 ---
