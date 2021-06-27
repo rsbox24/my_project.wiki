@@ -1,12 +1,13 @@
 ---
 ### git operation
->[[dele_git|dele_git]]
->>[[wiki_link|wiki_link]]
----
-### markdown
-[`hello`](/hello/) <br>
-[[abc|abc]]
----
 
+---
+<div style="background:yellow">
+  [[dele_git|dele_git]] <br>
+  [[wiki_link|wiki_link]] <br>
+</div>
 
-  [`proj-dele(delete project)`](/proj-dele/)
+---
+<div style="background:green">
+for fun
+</div>
