@@ -1,4 +1,7 @@
 ---
+### link
+[`mk_link`](https://daringfireball.net/projects/markdown/syntax#link)
+
 ---
 ### markdown tryial
 
